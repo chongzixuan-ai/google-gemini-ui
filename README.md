@@ -46,4 +46,4 @@ docker compose up # http://localhost:5173
 ## Deploy is ready for Vercel.
 
 ## Not using Vercel to deploy?
-Check this [step-by-step guide](https://www.tssfl.com/viewtopic.php?t=6778) created by [@TSSFL](https://github.com/TSSFL)
+Check this [step-by-step guide](https://www.tssfl.com/viewtopic.php?t=6778) created by [@TSSFL](https://github.com/chongzixuan-ai)
